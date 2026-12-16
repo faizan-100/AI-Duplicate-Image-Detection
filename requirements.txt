@@ -1,0 +1,12 @@
+opencv-python-headless
+numpy
+Pillow
+ImageHash
+scikit-learn
+scipy
+scikit-image
+torch
+torchvision
+timm
+pandas
+matplotlib

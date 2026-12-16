@@ -1,0 +1,19 @@
+{
+ "weights_differ_from_random_init": true,
+ "imagenet_top1_class_index_for_cat_photo": 285,
+ "top1_is_cat_class": true,
+ "identical_input_identical_embedding": true,
+ "embedding_shape_and_unit_norm": [
+  true,
+  true
+ ],
+ "unreadable_file_pixel_returns_None": true,
+ "unreadable_file_cnn_raises": true,
+ "all_black_pixel_abstains": true,
+ "family_split_deterministic": true,
+ "no_family_in_both_splits": true,
+ "metrics_match_hand_count": true,
+ "euclid_sq_equals_2_minus_2cos": true,
+ "sha_equal_for_exact_copy": true,
+ "sha_differs_for_jpeg": true
+}

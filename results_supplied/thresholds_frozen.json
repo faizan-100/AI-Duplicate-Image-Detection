@@ -1,0 +1,8 @@
+{
+ "sha256": 1.0,
+ "phash": 16.0,
+ "pixel": 0.982,
+ "cnn_cosine": 0.926,
+ "cnn_euclid": 0.385,
+ "pixel_historic_0.90": 0.9
+}

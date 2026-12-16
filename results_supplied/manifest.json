@@ -1,0 +1,3253 @@
+{
+ "seed": 42,
+ "rows": [
+  {
+   "file": "/root/work/data/orig/src000_aero1.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__exact_copy.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__resize50.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__jpeg30.jpg",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__bright40.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__crop70area.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src000_aero1__rot15.png",
+   "family": "F000",
+   "source": "src000_aero1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src001_aero3.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__exact_copy.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__resize50.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__jpeg30.jpg",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__bright40.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__crop70area.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src001_aero3__rot15.png",
+   "family": "F001",
+   "source": "src001_aero3.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src002_aloeL.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__exact_copy.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__resize50.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__jpeg30.jpg",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__bright40.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__crop70area.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src002_aloeL__rot15.png",
+   "family": "F002",
+   "source": "src002_aloeL.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src003_apple.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__exact_copy.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__resize50.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__jpeg30.jpg",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__bright40.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__crop70area.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src003_apple__rot15.png",
+   "family": "F003",
+   "source": "src003_apple.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src004_baboon.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__exact_copy.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__resize50.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__jpeg30.jpg",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__bright40.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__crop70area.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src004_baboon__rot15.png",
+   "family": "F004",
+   "source": "src004_baboon.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src005_basketball1.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__exact_copy.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__resize50.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__jpeg30.jpg",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__bright40.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__crop70area.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src005_basketball1__rot15.png",
+   "family": "F005",
+   "source": "src005_basketball1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src006_box_in_scene.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__exact_copy.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__resize50.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__jpeg30.jpg",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__bright40.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__crop70area.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src006_box_in_scene__rot15.png",
+   "family": "F006",
+   "source": "src006_box_in_scene.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src007_building.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__exact_copy.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__resize50.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__jpeg30.jpg",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__bright40.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__crop70area.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src007_building__rot15.png",
+   "family": "F007",
+   "source": "src007_building.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src008_butterfly.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__exact_copy.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__resize50.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__jpeg30.jpg",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__bright40.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__crop70area.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src008_butterfly__rot15.png",
+   "family": "F008",
+   "source": "src008_butterfly.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src009_castle.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__exact_copy.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__resize50.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__jpeg30.jpg",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__bright40.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__crop70area.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src009_castle__rot15.png",
+   "family": "F009",
+   "source": "src009_castle.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src010_chicky_512.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__exact_copy.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__resize50.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__jpeg30.jpg",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__bright40.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__crop70area.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src010_chicky_512__rot15.png",
+   "family": "F010",
+   "source": "src010_chicky_512.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src011_fruits.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__exact_copy.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__resize50.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__jpeg30.jpg",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__bright40.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__crop70area.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src011_fruits__rot15.png",
+   "family": "F011",
+   "source": "src011_fruits.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src012_graf1.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__exact_copy.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__resize50.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__jpeg30.jpg",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__bright40.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__crop70area.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src012_graf1__rot15.png",
+   "family": "F012",
+   "source": "src012_graf1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src013_home.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__exact_copy.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__resize50.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__jpeg30.jpg",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__bright40.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__crop70area.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src013_home__rot15.png",
+   "family": "F013",
+   "source": "src013_home.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src014_lena.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__exact_copy.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__resize50.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__jpeg30.jpg",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__bright40.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__crop70area.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src014_lena__rot15.png",
+   "family": "F014",
+   "source": "src014_lena.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src015_leuvenA.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__exact_copy.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__resize50.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__jpeg30.jpg",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__bright40.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__crop70area.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src015_leuvenA__rot15.png",
+   "family": "F015",
+   "source": "src015_leuvenA.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src016_licenseplate_motion.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__exact_copy.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__resize50.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__jpeg30.jpg",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__bright40.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__crop70area.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src016_licenseplate_motion__rot15.png",
+   "family": "F016",
+   "source": "src016_licenseplate_motion.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src017_messi5.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__exact_copy.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__resize50.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__jpeg30.jpg",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__bright40.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__crop70area.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src017_messi5__rot15.png",
+   "family": "F017",
+   "source": "src017_messi5.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src018_orange.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__exact_copy.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__resize50.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__jpeg30.jpg",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__bright40.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__crop70area.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src018_orange__rot15.png",
+   "family": "F018",
+   "source": "src018_orange.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src019_pca_test1.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__exact_copy.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__resize50.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__jpeg30.jpg",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__bright40.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__crop70area.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src019_pca_test1__rot15.png",
+   "family": "F019",
+   "source": "src019_pca_test1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src020_rgbd-color.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__exact_copy.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__resize50.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__jpeg30.jpg",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__bright40.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__crop70area.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src020_rgbd-color__rot15.png",
+   "family": "F020",
+   "source": "src020_rgbd-color.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src021_rubberwhale1.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__exact_copy.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__resize50.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__jpeg30.jpg",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__bright40.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__crop70area.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src021_rubberwhale1__rot15.png",
+   "family": "F021",
+   "source": "src021_rubberwhale1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src022_smarties.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__exact_copy.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__resize50.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__jpeg30.jpg",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__bright40.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__crop70area.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src022_smarties__rot15.png",
+   "family": "F022",
+   "source": "src022_smarties.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src023_squirrel_cls.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__exact_copy.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__resize50.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__jpeg30.jpg",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__bright40.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__crop70area.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src023_squirrel_cls__rot15.png",
+   "family": "F023",
+   "source": "src023_squirrel_cls.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src024_starry_night.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__exact_copy.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__resize50.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__jpeg30.jpg",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__bright40.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__crop70area.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src024_starry_night__rot15.png",
+   "family": "F024",
+   "source": "src024_starry_night.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src025_stuff.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__exact_copy.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__resize50.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__jpeg30.jpg",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__bright40.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__crop70area.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src025_stuff__rot15.png",
+   "family": "F025",
+   "source": "src025_stuff.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src026_left01.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__exact_copy.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__resize50.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__jpeg30.jpg",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__bright40.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__crop70area.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src026_left01__rot15.png",
+   "family": "F026",
+   "source": "src026_left01.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src027_left05.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__exact_copy.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__resize50.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__jpeg30.jpg",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__bright40.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__crop70area.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src027_left05__rot15.png",
+   "family": "F027",
+   "source": "src027_left05.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src028_left09.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__exact_copy.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__resize50.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__jpeg30.jpg",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__bright40.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__crop70area.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src028_left09__rot15.png",
+   "family": "F028",
+   "source": "src028_left09.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src029_left13.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__exact_copy.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__resize50.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__jpeg30.jpg",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__bright40.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__crop70area.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src029_left13__rot15.png",
+   "family": "F029",
+   "source": "src029_left13.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src030_right03.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__exact_copy.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__resize50.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__jpeg30.jpg",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__bright40.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__crop70area.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src030_right03__rot15.png",
+   "family": "F030",
+   "source": "src030_right03.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src031_right07.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__exact_copy.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__resize50.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__jpeg30.jpg",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__bright40.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__crop70area.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src031_right07__rot15.png",
+   "family": "F031",
+   "source": "src031_right07.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src032_right11.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__exact_copy.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__resize50.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__jpeg30.jpg",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__bright40.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__crop70area.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src032_right11__rot15.png",
+   "family": "F032",
+   "source": "src032_right11.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src033_pic1.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__exact_copy.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__resize50.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__jpeg30.jpg",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__bright40.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__crop70area.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src033_pic1__rot15.png",
+   "family": "F033",
+   "source": "src033_pic1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src034_pic3.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__exact_copy.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__resize50.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__jpeg30.jpg",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__bright40.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__crop70area.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src034_pic3__rot15.png",
+   "family": "F034",
+   "source": "src034_pic3.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src035_pic5.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__exact_copy.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__resize50.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__jpeg30.jpg",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__bright40.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__crop70area.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src035_pic5__rot15.png",
+   "family": "F035",
+   "source": "src035_pic5.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src036_cards.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__exact_copy.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__resize50.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__jpeg30.jpg",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__bright40.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__crop70area.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src036_cards__rot15.png",
+   "family": "F036",
+   "source": "src036_cards.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src037_board.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__exact_copy.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__resize50.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__jpeg30.jpg",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__bright40.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__crop70area.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src037_board__rot15.png",
+   "family": "F037",
+   "source": "src037_board.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src038_Blender_Suzanne1.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__exact_copy.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__resize50.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__jpeg30.jpg",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__bright40.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__crop70area.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src038_Blender_Suzanne1__rot15.png",
+   "family": "F038",
+   "source": "src038_Blender_Suzanne1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src039_ela_original.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__exact_copy.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__resize50.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__jpeg30.jpg",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__bright40.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__crop70area.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src039_ela_original__rot15.png",
+   "family": "F039",
+   "source": "src039_ela_original.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src040_text_defocus.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__exact_copy.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__resize50.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__jpeg30.jpg",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__bright40.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__crop70area.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src040_text_defocus__rot15.png",
+   "family": "F040",
+   "source": "src040_text_defocus.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src041_mcc_ccm_test.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__exact_copy.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__resize50.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__jpeg30.jpg",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__bright40.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__crop70area.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src041_mcc_ccm_test__rot15.png",
+   "family": "F041",
+   "source": "src041_mcc_ccm_test.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src042_left04.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__exact_copy.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__resize50.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__jpeg30.jpg",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__bright40.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__crop70area.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src042_left04__rot15.png",
+   "family": "F042",
+   "source": "src042_left04.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src043_right12.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__exact_copy.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__resize50.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__jpeg30.jpg",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__bright40.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__crop70area.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src043_right12__rot15.png",
+   "family": "F043",
+   "source": "src043_right12.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src044_gauge-1.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__exact_copy.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__resize50.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__jpeg30.jpg",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__bright40.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__crop70area.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src044_gauge-1__rot15.png",
+   "family": "F044",
+   "source": "src044_gauge-1.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src045_ellipses.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__exact_copy.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__resize50.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__jpeg30.jpg",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__bright40.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__crop70area.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src045_ellipses__rot15.png",
+   "family": "F045",
+   "source": "src045_ellipses.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src046_skastronaut.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__exact_copy.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__resize50.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__jpeg30.jpg",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__bright40.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__crop70area.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src046_skastronaut__rot15.png",
+   "family": "F046",
+   "source": "src046_skastronaut.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src047_skchelsea.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__exact_copy.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__resize50.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__jpeg30.jpg",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__bright40.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__crop70area.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src047_skchelsea__rot15.png",
+   "family": "F047",
+   "source": "src047_skchelsea.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src048_skcoffee.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__exact_copy.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__resize50.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__jpeg30.jpg",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__bright40.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__crop70area.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src048_skcoffee__rot15.png",
+   "family": "F048",
+   "source": "src048_skcoffee.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src049_skrocket.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__exact_copy.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__resize50.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__jpeg30.jpg",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__bright40.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__crop70area.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src049_skrocket__rot15.png",
+   "family": "F049",
+   "source": "src049_skrocket.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src050_skcamera.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__exact_copy.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__resize50.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__jpeg30.jpg",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__bright40.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__crop70area.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src050_skcamera__rot15.png",
+   "family": "F050",
+   "source": "src050_skcamera.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src051_skmoon.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__exact_copy.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__resize50.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__jpeg30.jpg",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__bright40.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__crop70area.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src051_skmoon__rot15.png",
+   "family": "F051",
+   "source": "src051_skmoon.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src052_skpage.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__exact_copy.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__resize50.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__jpeg30.jpg",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__bright40.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__crop70area.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src052_skpage__rot15.png",
+   "family": "F052",
+   "source": "src052_skpage.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src053_skbrick.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__exact_copy.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__resize50.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__jpeg30.jpg",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__bright40.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__crop70area.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src053_skbrick__rot15.png",
+   "family": "F053",
+   "source": "src053_skbrick.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src054_skgrass.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__exact_copy.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__resize50.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__jpeg30.jpg",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__bright40.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__crop70area.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src054_skgrass__rot15.png",
+   "family": "F054",
+   "source": "src054_skgrass.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src055_skgravel.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "original",
+   "params": "-",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__exact_copy.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__resize50.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__jpeg30.jpg",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__bright40.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__crop70area.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/derived/src055_skgravel__rot15.png",
+   "family": "F055",
+   "source": "src055_skgravel.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "test"
+  },
+  {
+   "file": "/root/work/data/orig/src056_skstereo_motorcycle.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__exact_copy.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__resize50.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__jpeg30.jpg",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__bright40.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__crop70area.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src056_skstereo_motorcycle__rot15.png",
+   "family": "F056",
+   "source": "src056_skstereo_motorcycle.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/orig/src057_skcat.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "original",
+   "params": "-",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__exact_copy.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "exact_copy",
+   "params": "byte copy",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__resize50.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "resize50",
+   "params": "50% each side, INTER_AREA, PNG",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__jpeg30.jpg",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "jpeg30",
+   "params": "JPEG quality 30",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__bright40.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "bright40",
+   "params": "additive +40 per channel, clipped at 255",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__crop70area.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "crop70area",
+   "params": "centred crop keeping 70% of area (83.7% per side), no resize",
+   "split": "dev"
+  },
+  {
+   "file": "/root/work/data/derived/src057_skcat__rot15.png",
+   "family": "F057",
+   "source": "src057_skcat.png",
+   "transform": "rot15",
+   "params": "15 deg about centre, same canvas, bilinear, black fill",
+   "split": "dev"
+  }
+ ]
+}
